@@ -1,0 +1,40 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://github.com/sonvu989#person",
+      "name": "Son Vu Canh Nau",
+      "jobTitle": "Nghệ nhân đồ gỗ mỹ nghệ",
+      "description": "Chuyên gia chế tác Bàn thờ Gỗ Gụ Lào từ Làng nghề Canh Nậu.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Thanh Xuân",
+        "addressRegion": "Hà Nội",
+        "addressCountry": "VN"
+      },
+      "hasOccupation": {
+        "@type": "Occupation",
+        "name": "Chế tác Bàn thờ & Nội thất"
+      }
+    },
+    {
+      "@type": "LocalBusiness",
+      "name": "Nội thất Shome - Sơn Vũ",
+      "url": "https://vach-ngan.com",
+      "logo": "https://vach-ngan.com/logo.png",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "20.9987576",
+        "longitude": "105.8128886"
+      },
+      "sameAs": [
+        "https://skyhome.vn",
+        "https://denphongngu.net",
+        "https://nhabephiendai.net",
+        "https://dothobangdong.net",
+        "https://github.com/sonvu989"
+      ]
+    }
+  ]
+}
